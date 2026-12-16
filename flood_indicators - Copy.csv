@@ -1,0 +1,16 @@
+﻿id,name,barangay,latitude,longitude,feature_type,risk_level
+F01,Amaga Flood Indicator,Amaga,10.3234,125.24672,Flood,Low
+F02,Ambao Flood Indicator,Ambao,10.337528,125.262245,Flood,High
+F03,An-an Flood Indicator,An-an,10.387532,125.241337,Flood,High
+F04,Baculod Flood Indicator,Baculod,10.363808,125.237689,Flood,High
+F05,Biasong Flood Indicator,Biasong,10.341265,125.244298,Flood,High
+F06,Bugho Flood Indicator,Bugho,10.365919,125.237761,Flood,High
+F07,Cat-iwing Flood Indicator,Cat-iwing,10.317621,125.265026,Flood,High
+F08,District I Flood Indicator,District I,10.349,125.245,Flood,High
+F09,District II Flood Indicator,District II,10.346,125.248,Flood,High
+F10,District III Flood Indicator,District III,10.349708,125.250793,Flood,High
+F11,Hubasan Flood Indicator,Hubasan,10.335438,125.228248,Flood,High
+F12,Lungsodaan Flood Indicator,Lungsodaan,10.3566,125.250374,Flood,High
+F13,Navalita Flood Indicator,Navalita,10.34937,125.234814,Flood,High
+F14,Sabang Flood Indicator,Sabang,10.359952,125.255951,Flood,High
+F15,Sagbok Flood Indicator,Sagbok,10.31988,125.264168,Flood,High

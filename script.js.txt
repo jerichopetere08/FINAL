@@ -1,0 +1,167 @@
+/* Hinundayan Hazard & Evacuation WebGIS
+   Data coordinates are GeoJSON [longitude, latitude].
+   This file first fetches the external GeoJSON, then uses an embedded fallback
+   so the same project can also be pasted into CodePen. */
+"use strict";
+window.HINUNDAYAN_GEOJSON = {"type":"FeatureCollection","name":"Hinundayan_Hazard_Evacuation_Data","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[125.212369,10.344389]},"properties":{"id":"1","name":"Cabulisan MG Elementary School","barangay":"Cabulisan","feature_type":"Evacuation Center","risk_level":"Safe","facility_status":"Potential","remarks":"School location","source_dataset":"evacuation_centers.csv"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[125.265026,10.317621]},"properties":{"id":"2","name":"Cat-iwing MG Elementary School","barangay":"Cat-iwing","feature_type":"Evacuation Center","risk_level":"Safe","facility_status":"Potential","remarks":"School location","source_dataset":"evacuation_centers.csv"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[125.250793,10.349708]},"properties":{"id":"3","name":"Hinundayan Central School","barangay":"District III","feature_type":"Evacuation Center","risk_level":"Safe","facility_status":"Potential","remarks":"School location","source_dataset":"evacuation_centers.csv"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[125.228248,10.335438]},"properties":{"id":"4","name":"Hubasan Elementary School","barangay":"Hubasan","feature_type":"Evacuation Center","risk_level":"Safe","facility_status":"Potential","remarks":"School location","source_dataset":"evacuation_centers.csv"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[125.250374,10.3566]},"properties":{"id":"5","name":"Lungsodaan Elementary School","barangay":"Lungsodaan","feature_type":"Evacuation Center","risk_level":"Safe","facility_status":"Previously assessed","remarks":"Verify current designation","source_dataset":"evacuation_centers.csv"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[125.24672,10.3234]},"properties":{"id":"6","name":"Amaga Elementary School","barangay":"Amaga","feature_type":"Evacuation Center","risk_level":"Safe","facility_status":"Potential","remarks":"School location","source_dataset":"evacuation_centers.csv"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[125.262245,10.337528]},"properties":{"id":"7","name":"Ambao Elementary School","barangay":"Ambao","feature_type":"Evacuation Center","risk_level":"Safe","facility_status":"Potential","remarks":"School location","source_dataset":"evacuation_centers.csv"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[125.241337,10.387532]},"properties":{"id":"8","name":"An-an Elementary School","barangay":"An-an","feature_type":"Evacuation Center","risk_level":"Safe","facility_status":"Potential","remarks":"School location","source_dataset":"evacuation_centers.csv"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[125.237689,10.363808]},"properties":{"id":"9","name":"Baculod Elementary School","barangay":"Baculod","feature_type":"Evacuation Center","risk_level":"Safe","facility_status":"Potential","remarks":"School location","source_dataset":"evacuation_centers.csv"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[125.244298,10.341265]},"properties":{"id":"10","name":"Biasong MG Elementary School","barangay":"Biasong","feature_type":"Evacuation Center","risk_level":"Safe","facility_status":"Potential","remarks":"School location","source_dataset":"evacuation_centers.csv"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[125.249031,10.356653]},"properties":{"id":"11","name":"Lungsodaan National High School","barangay":"Lungsodaan","feature_type":"Evacuation Center","risk_level":"Safe","facility_status":"Potential","remarks":"School location","source_dataset":"evacuation_centers.csv"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[125.234814,10.34937]},"properties":{"id":"12","name":"Navalita MG Elementary School","barangay":"Navalita","feature_type":"Evacuation Center","risk_level":"Safe","facility_status":"Potential","remarks":"School location","source_dataset":"evacuation_centers.csv"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[125.241022,10.315595]},"properties":{"id":"13","name":"Plaridel Elementary School","barangay":"Plaridel","feature_type":"Evacuation Center","risk_level":"Safe","facility_status":"Potential","remarks":"School location","source_dataset":"evacuation_centers.csv"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[125.264168,10.31988]},"properties":{"id":"14","name":"Sagbok Elementary School","barangay":"Sagbok","feature_type":"Evacuation Center","risk_level":"Safe","facility_status":"Potential","remarks":"School location","source_dataset":"evacuation_centers.csv"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[125.237761,10.365919]},"properties":{"id":"15","name":"Bugho Elementary School","barangay":"Bugho","feature_type":"Evacuation Center","risk_level":"Safe","facility_status":"Potential","remarks":"School location","source_dataset":"evacuation_centers.csv"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[125.239592,10.380787]},"properties":{"id":"16","name":"An-an Multipurpose Building","barangay":"An-an","feature_type":"Evacuation Center","risk_level":"Safe","facility_status":"Proposed","remarks":"DPWH project site","source_dataset":"evacuation_centers.csv"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[125.255951,10.359952]},"properties":{"id":"17","name":"Sabang Multipurpose Building","barangay":"Sabang","feature_type":"Evacuation Center","risk_level":"Safe","facility_status":"Proposed","remarks":"DPWH project site","source_dataset":"evacuation_centers.csv"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[125.24672,10.3234]},"properties":{"id":"F01","name":"Amaga Flood Indicator","barangay":"Amaga","feature_type":"Flood","risk_level":"Low","facility_status":"","remarks":"Flood hazard indicator point; not a mapped hazard-zone boundary.","source_dataset":"flood_indicators.csv"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[125.262245,10.337528]},"properties":{"id":"F02","name":"Ambao Flood Indicator","barangay":"Ambao","feature_type":"Flood","risk_level":"High","facility_status":"","remarks":"Flood hazard indicator point; not a mapped hazard-zone boundary.","source_dataset":"flood_indicators.csv"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[125.241337,10.387532]},"properties":{"id":"F03","name":"An-an Flood Indicator","barangay":"An-an","feature_type":"Flood","risk_level":"High","facility_status":"","remarks":"Flood hazard indicator point; not a mapped hazard-zone boundary.","source_dataset":"flood_indicators.csv"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[125.237689,10.363808]},"properties":{"id":"F04","name":"Baculod Flood Indicator","barangay":"Baculod","feature_type":"Flood","risk_level":"High","facility_status":"","remarks":"Flood hazard indicator point; not a mapped hazard-zone boundary.","source_dataset":"flood_indicators.csv"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[125.244298,10.341265]},"properties":{"id":"F05","name":"Biasong Flood Indicator","barangay":"Biasong","feature_type":"Flood","risk_level":"High","facility_status":"","remarks":"Flood hazard indicator point; not a mapped hazard-zone boundary.","source_dataset":"flood_indicators.csv"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[125.237761,10.365919]},"properties":{"id":"F06","name":"Bugho Flood Indicator","barangay":"Bugho","feature_type":"Flood","risk_level":"High","facility_status":"","remarks":"Flood hazard indicator point; not a mapped hazard-zone boundary.","source_dataset":"flood_indicators.csv"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[125.265026,10.317621]},"properties":{"id":"F07","name":"Cat-iwing Flood Indicator","barangay":"Cat-iwing","feature_type":"Flood","risk_level":"High","facility_status":"","remarks":"Flood hazard indicator point; not a mapped hazard-zone boundary.","source_dataset":"flood_indicators.csv"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[125.245,10.349]},"properties":{"id":"F08","name":"District I Flood Indicator","barangay":"District I","feature_type":"Flood","risk_level":"High","facility_status":"","remarks":"Flood hazard indicator point; not a mapped hazard-zone boundary.","source_dataset":"flood_indicators.csv"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[125.248,10.346]},"properties":{"id":"F09","name":"District II Flood Indicator","barangay":"District II","feature_type":"Flood","risk_level":"High","facility_status":"","remarks":"Flood hazard indicator point; not a mapped hazard-zone boundary.","source_dataset":"flood_indicators.csv"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[125.250793,10.349708]},"properties":{"id":"F10","name":"District III Flood Indicator","barangay":"District III","feature_type":"Flood","risk_level":"High","facility_status":"","remarks":"Flood hazard indicator point; not a mapped hazard-zone boundary.","source_dataset":"flood_indicators.csv"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[125.228248,10.335438]},"properties":{"id":"F11","name":"Hubasan Flood Indicator","barangay":"Hubasan","feature_type":"Flood","risk_level":"High","facility_status":"","remarks":"Flood hazard indicator point; not a mapped hazard-zone boundary.","source_dataset":"flood_indicators.csv"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[125.250374,10.3566]},"properties":{"id":"F12","name":"Lungsodaan Flood Indicator","barangay":"Lungsodaan","feature_type":"Flood","risk_level":"High","facility_status":"","remarks":"Flood hazard indicator point; not a mapped hazard-zone boundary.","source_dataset":"flood_indicators.csv"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[125.234814,10.34937]},"properties":{"id":"F13","name":"Navalita Flood Indicator","barangay":"Navalita","feature_type":"Flood","risk_level":"High","facility_status":"","remarks":"Flood hazard indicator point; not a mapped hazard-zone boundary.","source_dataset":"flood_indicators.csv"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[125.255951,10.359952]},"properties":{"id":"F14","name":"Sabang Flood Indicator","barangay":"Sabang","feature_type":"Flood","risk_level":"High","facility_status":"","remarks":"Flood hazard indicator point; not a mapped hazard-zone boundary.","source_dataset":"flood_indicators.csv"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[125.264168,10.31988]},"properties":{"id":"F15","name":"Sagbok Flood Indicator","barangay":"Sagbok","feature_type":"Flood","risk_level":"High","facility_status":"","remarks":"Flood hazard indicator point; not a mapped hazard-zone boundary.","source_dataset":"flood_indicators.csv"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[125.212369,10.344389]},"properties":{"id":"L01","name":"Cabulisan Landslide Indicator","barangay":"Cabulisan","feature_type":"Landslide","risk_level":"High","original_risk_label":"High","facility_status":"","remarks":"Landslide hazard indicator point; original classification retained in original_risk_label. Not a mapped hazard-zone boundary.","source_dataset":"landslide_indicators.csv"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[125.228248,10.335438]},"properties":{"id":"L02","name":"Hubasan Landslide Indicator","barangay":"Hubasan","feature_type":"Landslide","risk_level":"High","original_risk_label":"High","facility_status":"","remarks":"Landslide hazard indicator point; original classification retained in original_risk_label. Not a mapped hazard-zone boundary.","source_dataset":"landslide_indicators.csv"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[125.264168,10.31988]},"properties":{"id":"L03","name":"Sagbok Landslide Indicator","barangay":"Sagbok","feature_type":"Landslide","risk_level":"High","original_risk_label":"High","facility_status":"","remarks":"Landslide hazard indicator point; original classification retained in original_risk_label. Not a mapped hazard-zone boundary.","source_dataset":"landslide_indicators.csv"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[125.24672,10.3234]},"properties":{"id":"L04","name":"Amaga Landslide Indicator","barangay":"Amaga","feature_type":"Landslide","risk_level":"Moderate","original_risk_label":"Low/Moderate","facility_status":"","remarks":"Landslide hazard indicator point; original classification retained in original_risk_label. Not a mapped hazard-zone boundary.","source_dataset":"landslide_indicators.csv"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[125.262245,10.337528]},"properties":{"id":"L05","name":"Ambao Landslide Indicator","barangay":"Ambao","feature_type":"Landslide","risk_level":"Moderate","original_risk_label":"Low/Moderate","facility_status":"","remarks":"Landslide hazard indicator point; original classification retained in original_risk_label. Not a mapped hazard-zone boundary.","source_dataset":"landslide_indicators.csv"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[125.241337,10.387532]},"properties":{"id":"L06","name":"An-an Landslide Indicator","barangay":"An-an","feature_type":"Landslide","risk_level":"Moderate","original_risk_label":"Low/Moderate","facility_status":"","remarks":"Landslide hazard indicator point; original classification retained in original_risk_label. Not a mapped hazard-zone boundary.","source_dataset":"landslide_indicators.csv"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[125.237689,10.363808]},"properties":{"id":"L07","name":"Baculod Landslide Indicator","barangay":"Baculod","feature_type":"Landslide","risk_level":"Moderate","original_risk_label":"Low/Moderate","facility_status":"","remarks":"Landslide hazard indicator point; original classification retained in original_risk_label. Not a mapped hazard-zone boundary.","source_dataset":"landslide_indicators.csv"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[125.244298,10.341265]},"properties":{"id":"L08","name":"Biasong Landslide Indicator","barangay":"Biasong","feature_type":"Landslide","risk_level":"Moderate","original_risk_label":"Low/Moderate","facility_status":"","remarks":"Landslide hazard indicator point; original classification retained in original_risk_label. Not a mapped hazard-zone boundary.","source_dataset":"landslide_indicators.csv"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[125.237761,10.365919]},"properties":{"id":"L09","name":"Bugho Landslide Indicator","barangay":"Bugho","feature_type":"Landslide","risk_level":"Moderate","original_risk_label":"Low/Moderate","facility_status":"","remarks":"Landslide hazard indicator point; original classification retained in original_risk_label. Not a mapped hazard-zone boundary.","source_dataset":"landslide_indicators.csv"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[125.265026,10.317621]},"properties":{"id":"L10","name":"Cat-iwing Landslide Indicator","barangay":"Cat-iwing","feature_type":"Landslide","risk_level":"Moderate","original_risk_label":"Low/Moderate","facility_status":"","remarks":"Landslide hazard indicator point; original classification retained in original_risk_label. Not a mapped hazard-zone boundary.","source_dataset":"landslide_indicators.csv"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[125.234814,10.34937]},"properties":{"id":"L11","name":"Navalita Landslide Indicator","barangay":"Navalita","feature_type":"Landslide","risk_level":"Moderate","original_risk_label":"Low/Moderate","facility_status":"","remarks":"Landslide hazard indicator point; original classification retained in original_risk_label. Not a mapped hazard-zone boundary.","source_dataset":"landslide_indicators.csv"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[125.241022,10.315595]},"properties":{"id":"L12","name":"Plaridel Landslide Indicator","barangay":"Plaridel","feature_type":"Landslide","risk_level":"Moderate","original_risk_label":"Low/Moderate","facility_status":"","remarks":"Landslide hazard indicator point; original classification retained in original_risk_label. Not a mapped hazard-zone boundary.","source_dataset":"landslide_indicators.csv"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[125.255951,10.359952]},"properties":{"id":"L13","name":"Sabang Landslide Indicator","barangay":"Sabang","feature_type":"Landslide","risk_level":"Moderate","original_risk_label":"Low/Moderate","facility_status":"","remarks":"Landslide hazard indicator point; original classification retained in original_risk_label. Not a mapped hazard-zone boundary.","source_dataset":"landslide_indicators.csv"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[125.24672,10.3234]},"properties":{"id":"S01","name":"Amaga Screening Point","barangay":"Amaga","feature_type":"Screening","risk_level":"Unclassified","flood_risk":"Low","landslide_risk":"Low/Moderate","status":"Unverified","remarks":"Screening point only; unverified reference, not a confirmed evacuation center.","source_dataset":"screening_point.csv"}}]};
+
+
+const MAP_CENTER = [10.3485, 125.2465];
+const MAP_ZOOM = 13;
+// Primary reference marker is the supplied Amaga screening point, NOT a verified command center.
+const REFERENCE_POINT = { name: "Amaga Screening Point (unverified)", latitude: 10.323400, longitude: 125.246720 };
+
+const COLORS = {
+  high: "#D62828", moderate: "#F4A261", low: "#2A9D62",
+  facility: "#1677B8", proposed: "#7952A3", unclassified: "#929DA5"
+};
+
+const map = L.map("map", { preferCanvas: true }).setView(MAP_CENTER, MAP_ZOOM);
+const streets = L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+  maxZoom: 19, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+});
+const imagery = L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}", {
+  maxZoom: 19, attribution: "Tiles &copy; Esri"
+});
+streets.addTo(map);
+L.control.layers({"OpenStreetMap": streets, "Esri World Imagery": imagery}, null, {collapsed: true}).addTo(map);
+
+const layers = {
+  flood: L.layerGroup().addTo(map),
+  landslide: L.layerGroup().addTo(map),
+  facilities: L.layerGroup().addTo(map),
+  proposed: L.layerGroup().addTo(map),
+  screening: L.layerGroup().addTo(map)
+};
+
+function safe(value, fallback="Not provided") {
+  return value === null || value === undefined || String(value).trim() === "" ? fallback : String(value);
+}
+function popupHTML(p, latlng) {
+  const type = safe(p.feature_type);
+  const risk = safe(p.risk_level);
+  const remarks = safe(p.remarks);
+  const coords = `${latlng.lat.toFixed(6)}, ${latlng.lng.toFixed(6)}`;
+  const extra = p.feature_type === "Evacuation Center"
+    ? `<div class="popup-line"><span class="popup-label">Facility status:</span> ${safe(p.facility_status)}</div>`
+    : p.feature_type === "Screening"
+      ? `<div class="popup-line"><span class="popup-label">Flood risk:</span> ${safe(p.flood_risk)}</div><div class="popup-line"><span class="popup-label">Landslide risk:</span> ${safe(p.landslide_risk)}</div><div class="popup-line"><span class="popup-label">Screening status:</span> ${safe(p.status)}</div>`
+      : (p.original_risk_label ? `<div class="popup-line"><span class="popup-label">Original risk label:</span> ${safe(p.original_risk_label)}</div>` : "");
+  return `<div class="popup-title">${safe(p.name)}</div>
+    <div class="popup-line"><span class="popup-label">Feature type:</span> ${type}</div>
+    <div class="popup-line"><span class="popup-label">Barangay:</span> ${safe(p.barangay)}</div>
+    <div class="popup-line"><span class="popup-label">Risk level:</span> ${risk}</div>${extra}
+    <div class="popup-line"><span class="popup-label">Coordinates:</span> ${coords}</div>
+    <div class="popup-line"><span class="popup-label">Remarks:</span> ${remarks}</div>`;
+}
+function colorFor(p) {
+  if (p.feature_type === "Evacuation Center") {
+    return p.facility_status === "Proposed" ? COLORS.proposed : COLORS.facility;
+  }
+  const r = String(p.risk_level || "").toLowerCase();
+  if (r === "high") return COLORS.high;
+  if (r === "moderate" || r === "low/moderate") return COLORS.moderate;
+  if (r === "low") return COLORS.low;
+  return COLORS.unclassified;
+}
+function targetLayer(p) {
+  if (p.feature_type === "Flood") return layers.flood;
+  if (p.feature_type === "Landslide") return layers.landslide;
+  if (p.feature_type === "Evacuation Center") return p.facility_status === "Proposed" ? layers.proposed : layers.facilities;
+  return layers.screening;
+}
+function renderFeature(feature, layer) {
+  const p = feature.properties || {};
+  layer.bindPopup(popupHTML(p, layer.getLatLng()));
+}
+function pointStyle(feature, latlng) {
+  const p = feature.properties || {};
+  const color = colorFor(p);
+  const isFacility = p.feature_type === "Evacuation Center";
+  const marker = L.circleMarker(latlng, {
+    radius: isFacility ? 8 : (p.feature_type === "Screening" ? 7 : 7),
+    color: "#ffffff", weight: 1.6, fillColor: color, fillOpacity: 0.94
+  });
+  renderFeature(feature, marker);
+  marker.addTo(targetLayer(p));
+  return marker;
+}
+function setStatus(message, isError=false) {
+  const el = document.getElementById("data-status");
+  el.textContent = message;
+  el.style.color = isError ? "#b42318" : "#28734c";
+}
+function updateCounts(data) {
+  const all = data.features || [];
+  const count = t => all.filter(f => f.properties && f.properties.feature_type === t).length;
+  document.getElementById("count-total").textContent = all.length;
+  document.getElementById("count-flood").textContent = count("Flood");
+  document.getElementById("count-landslide").textContent = count("Landslide");
+  document.getElementById("count-facility").textContent = count("Evacuation Center");
+  document.getElementById("count-screen").textContent = count("Screening");
+}
+function validateGeoJSON(data) {
+  if (!data || data.type !== "FeatureCollection" || !Array.isArray(data.features)) {
+    throw new Error("The data is not a valid GeoJSON FeatureCollection.");
+  }
+  for (const [i, f] of data.features.entries()) {
+    if (!f || f.type !== "Feature" || !f.geometry || f.geometry.type !== "Point" ||
+        !Array.isArray(f.geometry.coordinates) || f.geometry.coordinates.length < 2) {
+      throw new Error(`Invalid point geometry at feature ${i + 1}.`);
+    }
+    const [lon, lat] = f.geometry.coordinates;
+    if (!Number.isFinite(lon) || !Number.isFinite(lat) || lon < -180 || lon > 180 || lat < -90 || lat > 90) {
+      throw new Error(`Invalid [longitude, latitude] at feature ${i + 1}.`);
+    }
+    if (!f.properties || !f.properties.name || !f.properties.feature_type) {
+      throw new Error(`Missing name or feature_type at feature ${i + 1}.`);
+    }
+  }
+  return data;
+}
+async function loadSpatialData() {
+  let data = null;
+  let fetchNote = "";
+  try {
+    if (window.HINUNDAYAN_GEOJSON) {
+      data = validateGeoJSON(window.HINUNDAYAN_GEOJSON);
+      fetchNote = "Embedded GeoJSON loaded (CodePen-ready).";
+    } else {
+      const response = await fetch("./data/hinundayan_hazards.geojson", {cache: "no-store"});
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      data = validateGeoJSON(await response.json());
+      fetchNote = "External GeoJSON loaded.";
+    }
+  } catch (error) {
+    throw new Error(`Could not load spatial data. ${error.message}`);
+  }
+  const geoLayer = L.geoJSON(data, {pointToLayer: pointStyle});
+  updateCounts(data);
+  const bounds = geoLayer.getBounds();
+  if (bounds.isValid()) map.fitBounds(bounds.pad(0.12), {maxZoom: 14});
+  setStatus(`${fetchNote} ${data.features.length} features loaded.`);
+  return data;
+}
+function connectLayerToggles() {
+  const controls = [
+    ["show-flood", layers.flood], ["show-landslide", layers.landslide],
+    ["show-facilities", layers.facilities], ["show-proposed", layers.proposed],
+    ["show-screening", layers.screening]
+  ];
+  controls.forEach(([id, layer]) => {
+    document.getElementById(id).addEventListener("change", event => {
+      if (event.target.checked) layer.addTo(map);
+      else map.removeLayer(layer);
+    });
+  });
+}
+function addReferenceMarker() {
+  const ref = L.marker([REFERENCE_POINT.latitude, REFERENCE_POINT.longitude]).addTo(map);
+  ref.bindPopup(`<strong>${REFERENCE_POINT.name}</strong><br>Reference screening point only; not a verified MDRRMO/Municipal Hall location.`);
+}
+connectLayerToggles();
+addReferenceMarker();
+loadSpatialData().catch(error => {
+  console.error(error);
+  setStatus(error.message, true);
+});

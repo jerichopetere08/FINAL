@@ -1,0 +1,14 @@
+﻿id,name,barangay,latitude,longitude,feature_type,risk_level
+L01,Cabulisan Landslide Indicator,Cabulisan,10.344389,125.212369,Landslide,High
+L02,Hubasan Landslide Indicator,Hubasan,10.335438,125.228248,Landslide,High
+L03,Sagbok Landslide Indicator,Sagbok,10.31988,125.264168,Landslide,High
+L04,Amaga Landslide Indicator,Amaga,10.3234,125.24672,Landslide,Low/Moderate
+L05,Ambao Landslide Indicator,Ambao,10.337528,125.262245,Landslide,Low/Moderate
+L06,An-an Landslide Indicator,An-an,10.387532,125.241337,Landslide,Low/Moderate
+L07,Baculod Landslide Indicator,Baculod,10.363808,125.237689,Landslide,Low/Moderate
+L08,Biasong Landslide Indicator,Biasong,10.341265,125.244298,Landslide,Low/Moderate
+L09,Bugho Landslide Indicator,Bugho,10.365919,125.237761,Landslide,Low/Moderate
+L10,Cat-iwing Landslide Indicator,Cat-iwing,10.317621,125.265026,Landslide,Low/Moderate
+L11,Navalita Landslide Indicator,Navalita,10.34937,125.234814,Landslide,Low/Moderate
+L12,Plaridel Landslide Indicator,Plaridel,10.315595,125.241022,Landslide,Low/Moderate
+L13,Sabang Landslide Indicator,Sabang,10.359952,125.255951,Landslide,Low/Moderate

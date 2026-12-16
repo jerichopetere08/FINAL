@@ -1,0 +1,26 @@
+<div class="app">
+  <header class="topbar"><div><p class="eyebrow">DISASTER RISK REDUCTION • WEBGIS</p><h1>Hinundayan Hazard & Evacuation Map</h1><p class="subtitle">Hinundayan, Southern Leyte, Philippines</p></div></header>
+  <main class="layout">
+    <aside class="sidebar">
+      <section class="panel"><h2>Map layers</h2>
+        <label class="toggle"><input type="checkbox" id="show-flood" checked> Flood indicators</label>
+        <label class="toggle"><input type="checkbox" id="show-landslide" checked> Landslide indicators</label>
+        <label class="toggle"><input type="checkbox" id="show-facilities" checked> Potential / assessed facilities</label>
+        <label class="toggle"><input type="checkbox" id="show-proposed" checked> Proposed facilities</label>
+        <label class="toggle"><input type="checkbox" id="show-screening" checked> Screening point</label>
+      </section>
+      <section class="panel"><h2>Legend</h2>
+        <div class="legend-row"><i class="dot red"></i> High hazard</div><div class="legend-row"><i class="dot orange"></i> Moderate hazard*</div>
+        <div class="legend-row"><i class="dot green"></i> Low hazard</div><div class="legend-row"><i class="dot blue"></i> Potential / previously assessed facility</div>
+        <div class="legend-row"><i class="dot purple"></i> Proposed facility</div><div class="legend-row"><i class="dot gray"></i> Unclassified / screening</div>
+        <p class="small">*Low/Moderate is styled as Moderate; original label retained.</p>
+      </section>
+      <section class="panel stats"><h2>Dataset summary</h2><div><strong id="count-total">46</strong><span>Total</span></div><div><strong id="count-flood">15</strong><span>Flood</span></div><div><strong id="count-landslide">13</strong><span>Landslide</span></div><div><strong id="count-facility">17</strong><span>Facilities</span></div><div><strong id="count-screen">1</strong><span>Screening</span></div></section>
+      <section class="panel"><h2>Important notice</h2><p>Facility sites are potential, previously assessed, or proposed—not all confirmed evacuation centers. Verify designation, safety, capacity, accessibility, and operational status with the MDRRMO/LGU.</p><p>Hazard records are point indicators, not official hazard-zone polygons.</p></section>
+      <section class="panel"><h2>Data status</h2><p id="data-status">Loading embedded data…</p></section>
+    </aside>
+    <section class="map-panel"><div id="map"></div><p class="map-footnote">Click a point for details. Switch basemaps using the layer control.</p></section>
+  </main>
+</div>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>

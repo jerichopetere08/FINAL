@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Interactive hazard indicator and potential evacuation facility map for Hinundayan, Southern Leyte.">
+  <title>Hinundayan Hazard & Evacuation WebGIS</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div><p class="eyebrow">DISASTER RISK REDUCTION • WEBGIS</p><h1>Hinundayan Hazard & Evacuation Map</h1>
+    <p class="subtitle">Hinundayan, Southern Leyte, Philippines</p></div>
+    <div class="header-tag">Interactive spatial screening map</div>
+  </header>
+  <main class="layout">
+    <aside class="sidebar" aria-label="Map information and controls">
+      <section class="panel"><h2>Map layers</h2>
+        <label class="toggle"><input type="checkbox" id="show-flood" checked> Flood indicators</label>
+        <label class="toggle"><input type="checkbox" id="show-landslide" checked> Landslide indicators</label>
+        <label class="toggle"><input type="checkbox" id="show-facilities" checked> Potential / assessed facilities</label>
+        <label class="toggle"><input type="checkbox" id="show-proposed" checked> Proposed facilities</label>
+        <label class="toggle"><input type="checkbox" id="show-screening" checked> Screening point</label>
+      </section>
+      <section class="panel"><h2>Legend</h2>
+        <div class="legend-row"><span class="dot red"></span> High hazard</div>
+        <div class="legend-row"><span class="dot orange"></span> Moderate hazard*</div>
+        <div class="legend-row"><span class="dot green"></span> Low hazard</div>
+        <div class="legend-row"><span class="dot blue"></span> Potential / previously assessed facility</div>
+        <div class="legend-row"><span class="dot purple"></span> Proposed facility</div>
+        <div class="legend-row"><span class="dot gray"></span> Unclassified / screening</div>
+        <p class="small">*The supplied “Low/Moderate” landslide class is displayed as Moderate while its original label is retained in the data.</p>
+      </section>
+      <section class="panel stats"><h2>Dataset summary</h2>
+        <div><strong id="count-total">46</strong><span>Total features</span></div>
+        <div><strong id="count-flood">15</strong><span>Flood indicators</span></div>
+        <div><strong id="count-landslide">13</strong><span>Landslide indicators</span></div>
+        <div><strong id="count-facility">17</strong><span>Facility records</span></div>
+        <div><strong id="count-screen">1</strong><span>Screening point</span></div>
+      </section>
+      <section class="panel"><h2>Important data notice</h2>
+        <p>Facility points are potential, previously assessed, or proposed sites—not all confirmed or officially designated evacuation centers. Verify designation, building safety, capacity, accessibility, and operational status with the MDRRMO/LGU before use.</p>
+        <p>Hazard records are point indicators, not official flood or landslide polygons. They do not define the full extent of hazardous areas.</p>
+      </section>
+      <section class="panel"><h2>Data status</h2><p id="data-status" role="status">Loading spatial data…</p></section>
+    </aside>
+    <section class="map-panel" aria-label="Interactive map"><div id="map" role="application" aria-label="Interactive map of Hinundayan"></div>
+      <div class="map-footnote">Click a point to inspect its attributes. Use the layer control to switch basemaps.</div>
+    </section>
+  </main>
+  <footer><span>Academic WebGIS project • Data supplied for coursework</span><span>Map tiles © OpenStreetMap contributors / Esri</span></footer>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="data/embedded_geojson.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,941 @@
+{
+  "type": "FeatureCollection",
+  "name": "Hinundayan_Hazard_Evacuation_Data",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.212369,
+          10.344389
+        ]
+      },
+      "properties": {
+        "id": "1",
+        "name": "Cabulisan MG Elementary School",
+        "barangay": "Cabulisan",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "facility_status": "Potential",
+        "remarks": "School location",
+        "source_dataset": "evacuation_centers.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.265026,
+          10.317621
+        ]
+      },
+      "properties": {
+        "id": "2",
+        "name": "Cat-iwing MG Elementary School",
+        "barangay": "Cat-iwing",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "facility_status": "Potential",
+        "remarks": "School location",
+        "source_dataset": "evacuation_centers.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.250793,
+          10.349708
+        ]
+      },
+      "properties": {
+        "id": "3",
+        "name": "Hinundayan Central School",
+        "barangay": "District III",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "facility_status": "Potential",
+        "remarks": "School location",
+        "source_dataset": "evacuation_centers.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.228248,
+          10.335438
+        ]
+      },
+      "properties": {
+        "id": "4",
+        "name": "Hubasan Elementary School",
+        "barangay": "Hubasan",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "facility_status": "Potential",
+        "remarks": "School location",
+        "source_dataset": "evacuation_centers.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.250374,
+          10.3566
+        ]
+      },
+      "properties": {
+        "id": "5",
+        "name": "Lungsodaan Elementary School",
+        "barangay": "Lungsodaan",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "facility_status": "Previously assessed",
+        "remarks": "Verify current designation",
+        "source_dataset": "evacuation_centers.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.24672,
+          10.3234
+        ]
+      },
+      "properties": {
+        "id": "6",
+        "name": "Amaga Elementary School",
+        "barangay": "Amaga",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "facility_status": "Potential",
+        "remarks": "School location",
+        "source_dataset": "evacuation_centers.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.262245,
+          10.337528
+        ]
+      },
+      "properties": {
+        "id": "7",
+        "name": "Ambao Elementary School",
+        "barangay": "Ambao",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "facility_status": "Potential",
+        "remarks": "School location",
+        "source_dataset": "evacuation_centers.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.241337,
+          10.387532
+        ]
+      },
+      "properties": {
+        "id": "8",
+        "name": "An-an Elementary School",
+        "barangay": "An-an",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "facility_status": "Potential",
+        "remarks": "School location",
+        "source_dataset": "evacuation_centers.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.237689,
+          10.363808
+        ]
+      },
+      "properties": {
+        "id": "9",
+        "name": "Baculod Elementary School",
+        "barangay": "Baculod",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "facility_status": "Potential",
+        "remarks": "School location",
+        "source_dataset": "evacuation_centers.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.244298,
+          10.341265
+        ]
+      },
+      "properties": {
+        "id": "10",
+        "name": "Biasong MG Elementary School",
+        "barangay": "Biasong",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "facility_status": "Potential",
+        "remarks": "School location",
+        "source_dataset": "evacuation_centers.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.249031,
+          10.356653
+        ]
+      },
+      "properties": {
+        "id": "11",
+        "name": "Lungsodaan National High School",
+        "barangay": "Lungsodaan",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "facility_status": "Potential",
+        "remarks": "School location",
+        "source_dataset": "evacuation_centers.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.234814,
+          10.34937
+        ]
+      },
+      "properties": {
+        "id": "12",
+        "name": "Navalita MG Elementary School",
+        "barangay": "Navalita",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "facility_status": "Potential",
+        "remarks": "School location",
+        "source_dataset": "evacuation_centers.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.241022,
+          10.315595
+        ]
+      },
+      "properties": {
+        "id": "13",
+        "name": "Plaridel Elementary School",
+        "barangay": "Plaridel",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "facility_status": "Potential",
+        "remarks": "School location",
+        "source_dataset": "evacuation_centers.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.264168,
+          10.31988
+        ]
+      },
+      "properties": {
+        "id": "14",
+        "name": "Sagbok Elementary School",
+        "barangay": "Sagbok",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "facility_status": "Potential",
+        "remarks": "School location",
+        "source_dataset": "evacuation_centers.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.237761,
+          10.365919
+        ]
+      },
+      "properties": {
+        "id": "15",
+        "name": "Bugho Elementary School",
+        "barangay": "Bugho",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "facility_status": "Potential",
+        "remarks": "School location",
+        "source_dataset": "evacuation_centers.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.239592,
+          10.380787
+        ]
+      },
+      "properties": {
+        "id": "16",
+        "name": "An-an Multipurpose Building",
+        "barangay": "An-an",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "facility_status": "Proposed",
+        "remarks": "DPWH project site",
+        "source_dataset": "evacuation_centers.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.255951,
+          10.359952
+        ]
+      },
+      "properties": {
+        "id": "17",
+        "name": "Sabang Multipurpose Building",
+        "barangay": "Sabang",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "facility_status": "Proposed",
+        "remarks": "DPWH project site",
+        "source_dataset": "evacuation_centers.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.24672,
+          10.3234
+        ]
+      },
+      "properties": {
+        "id": "F01",
+        "name": "Amaga Flood Indicator",
+        "barangay": "Amaga",
+        "feature_type": "Flood",
+        "risk_level": "Low",
+        "facility_status": "",
+        "remarks": "Flood hazard indicator point; not a mapped hazard-zone boundary.",
+        "source_dataset": "flood_indicators.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.262245,
+          10.337528
+        ]
+      },
+      "properties": {
+        "id": "F02",
+        "name": "Ambao Flood Indicator",
+        "barangay": "Ambao",
+        "feature_type": "Flood",
+        "risk_level": "High",
+        "facility_status": "",
+        "remarks": "Flood hazard indicator point; not a mapped hazard-zone boundary.",
+        "source_dataset": "flood_indicators.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.241337,
+          10.387532
+        ]
+      },
+      "properties": {
+        "id": "F03",
+        "name": "An-an Flood Indicator",
+        "barangay": "An-an",
+        "feature_type": "Flood",
+        "risk_level": "High",
+        "facility_status": "",
+        "remarks": "Flood hazard indicator point; not a mapped hazard-zone boundary.",
+        "source_dataset": "flood_indicators.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.237689,
+          10.363808
+        ]
+      },
+      "properties": {
+        "id": "F04",
+        "name": "Baculod Flood Indicator",
+        "barangay": "Baculod",
+        "feature_type": "Flood",
+        "risk_level": "High",
+        "facility_status": "",
+        "remarks": "Flood hazard indicator point; not a mapped hazard-zone boundary.",
+        "source_dataset": "flood_indicators.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.244298,
+          10.341265
+        ]
+      },
+      "properties": {
+        "id": "F05",
+        "name": "Biasong Flood Indicator",
+        "barangay": "Biasong",
+        "feature_type": "Flood",
+        "risk_level": "High",
+        "facility_status": "",
+        "remarks": "Flood hazard indicator point; not a mapped hazard-zone boundary.",
+        "source_dataset": "flood_indicators.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.237761,
+          10.365919
+        ]
+      },
+      "properties": {
+        "id": "F06",
+        "name": "Bugho Flood Indicator",
+        "barangay": "Bugho",
+        "feature_type": "Flood",
+        "risk_level": "High",
+        "facility_status": "",
+        "remarks": "Flood hazard indicator point; not a mapped hazard-zone boundary.",
+        "source_dataset": "flood_indicators.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.265026,
+          10.317621
+        ]
+      },
+      "properties": {
+        "id": "F07",
+        "name": "Cat-iwing Flood Indicator",
+        "barangay": "Cat-iwing",
+        "feature_type": "Flood",
+        "risk_level": "High",
+        "facility_status": "",
+        "remarks": "Flood hazard indicator point; not a mapped hazard-zone boundary.",
+        "source_dataset": "flood_indicators.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.245,
+          10.349
+        ]
+      },
+      "properties": {
+        "id": "F08",
+        "name": "District I Flood Indicator",
+        "barangay": "District I",
+        "feature_type": "Flood",
+        "risk_level": "High",
+        "facility_status": "",
+        "remarks": "Flood hazard indicator point; not a mapped hazard-zone boundary.",
+        "source_dataset": "flood_indicators.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.248,
+          10.346
+        ]
+      },
+      "properties": {
+        "id": "F09",
+        "name": "District II Flood Indicator",
+        "barangay": "District II",
+        "feature_type": "Flood",
+        "risk_level": "High",
+        "facility_status": "",
+        "remarks": "Flood hazard indicator point; not a mapped hazard-zone boundary.",
+        "source_dataset": "flood_indicators.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.250793,
+          10.349708
+        ]
+      },
+      "properties": {
+        "id": "F10",
+        "name": "District III Flood Indicator",
+        "barangay": "District III",
+        "feature_type": "Flood",
+        "risk_level": "High",
+        "facility_status": "",
+        "remarks": "Flood hazard indicator point; not a mapped hazard-zone boundary.",
+        "source_dataset": "flood_indicators.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.228248,
+          10.335438
+        ]
+      },
+      "properties": {
+        "id": "F11",
+        "name": "Hubasan Flood Indicator",
+        "barangay": "Hubasan",
+        "feature_type": "Flood",
+        "risk_level": "High",
+        "facility_status": "",
+        "remarks": "Flood hazard indicator point; not a mapped hazard-zone boundary.",
+        "source_dataset": "flood_indicators.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.250374,
+          10.3566
+        ]
+      },
+      "properties": {
+        "id": "F12",
+        "name": "Lungsodaan Flood Indicator",
+        "barangay": "Lungsodaan",
+        "feature_type": "Flood",
+        "risk_level": "High",
+        "facility_status": "",
+        "remarks": "Flood hazard indicator point; not a mapped hazard-zone boundary.",
+        "source_dataset": "flood_indicators.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.234814,
+          10.34937
+        ]
+      },
+      "properties": {
+        "id": "F13",
+        "name": "Navalita Flood Indicator",
+        "barangay": "Navalita",
+        "feature_type": "Flood",
+        "risk_level": "High",
+        "facility_status": "",
+        "remarks": "Flood hazard indicator point; not a mapped hazard-zone boundary.",
+        "source_dataset": "flood_indicators.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.255951,
+          10.359952
+        ]
+      },
+      "properties": {
+        "id": "F14",
+        "name": "Sabang Flood Indicator",
+        "barangay": "Sabang",
+        "feature_type": "Flood",
+        "risk_level": "High",
+        "facility_status": "",
+        "remarks": "Flood hazard indicator point; not a mapped hazard-zone boundary.",
+        "source_dataset": "flood_indicators.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.264168,
+          10.31988
+        ]
+      },
+      "properties": {
+        "id": "F15",
+        "name": "Sagbok Flood Indicator",
+        "barangay": "Sagbok",
+        "feature_type": "Flood",
+        "risk_level": "High",
+        "facility_status": "",
+        "remarks": "Flood hazard indicator point; not a mapped hazard-zone boundary.",
+        "source_dataset": "flood_indicators.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.212369,
+          10.344389
+        ]
+      },
+      "properties": {
+        "id": "L01",
+        "name": "Cabulisan Landslide Indicator",
+        "barangay": "Cabulisan",
+        "feature_type": "Landslide",
+        "risk_level": "High",
+        "original_risk_label": "High",
+        "facility_status": "",
+        "remarks": "Landslide hazard indicator point; original classification retained in original_risk_label. Not a mapped hazard-zone boundary.",
+        "source_dataset": "landslide_indicators.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.228248,
+          10.335438
+        ]
+      },
+      "properties": {
+        "id": "L02",
+        "name": "Hubasan Landslide Indicator",
+        "barangay": "Hubasan",
+        "feature_type": "Landslide",
+        "risk_level": "High",
+        "original_risk_label": "High",
+        "facility_status": "",
+        "remarks": "Landslide hazard indicator point; original classification retained in original_risk_label. Not a mapped hazard-zone boundary.",
+        "source_dataset": "landslide_indicators.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.264168,
+          10.31988
+        ]
+      },
+      "properties": {
+        "id": "L03",
+        "name": "Sagbok Landslide Indicator",
+        "barangay": "Sagbok",
+        "feature_type": "Landslide",
+        "risk_level": "High",
+        "original_risk_label": "High",
+        "facility_status": "",
+        "remarks": "Landslide hazard indicator point; original classification retained in original_risk_label. Not a mapped hazard-zone boundary.",
+        "source_dataset": "landslide_indicators.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.24672,
+          10.3234
+        ]
+      },
+      "properties": {
+        "id": "L04",
+        "name": "Amaga Landslide Indicator",
+        "barangay": "Amaga",
+        "feature_type": "Landslide",
+        "risk_level": "Moderate",
+        "original_risk_label": "Low/Moderate",
+        "facility_status": "",
+        "remarks": "Landslide hazard indicator point; original classification retained in original_risk_label. Not a mapped hazard-zone boundary.",
+        "source_dataset": "landslide_indicators.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.262245,
+          10.337528
+        ]
+      },
+      "properties": {
+        "id": "L05",
+        "name": "Ambao Landslide Indicator",
+        "barangay": "Ambao",
+        "feature_type": "Landslide",
+        "risk_level": "Moderate",
+        "original_risk_label": "Low/Moderate",
+        "facility_status": "",
+        "remarks": "Landslide hazard indicator point; original classification retained in original_risk_label. Not a mapped hazard-zone boundary.",
+        "source_dataset": "landslide_indicators.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.241337,
+          10.387532
+        ]
+      },
+      "properties": {
+        "id": "L06",
+        "name": "An-an Landslide Indicator",
+        "barangay": "An-an",
+        "feature_type": "Landslide",
+        "risk_level": "Moderate",
+        "original_risk_label": "Low/Moderate",
+        "facility_status": "",
+        "remarks": "Landslide hazard indicator point; original classification retained in original_risk_label. Not a mapped hazard-zone boundary.",
+        "source_dataset": "landslide_indicators.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.237689,
+          10.363808
+        ]
+      },
+      "properties": {
+        "id": "L07",
+        "name": "Baculod Landslide Indicator",
+        "barangay": "Baculod",
+        "feature_type": "Landslide",
+        "risk_level": "Moderate",
+        "original_risk_label": "Low/Moderate",
+        "facility_status": "",
+        "remarks": "Landslide hazard indicator point; original classification retained in original_risk_label. Not a mapped hazard-zone boundary.",
+        "source_dataset": "landslide_indicators.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.244298,
+          10.341265
+        ]
+      },
+      "properties": {
+        "id": "L08",
+        "name": "Biasong Landslide Indicator",
+        "barangay": "Biasong",
+        "feature_type": "Landslide",
+        "risk_level": "Moderate",
+        "original_risk_label": "Low/Moderate",
+        "facility_status": "",
+        "remarks": "Landslide hazard indicator point; original classification retained in original_risk_label. Not a mapped hazard-zone boundary.",
+        "source_dataset": "landslide_indicators.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.237761,
+          10.365919
+        ]
+      },
+      "properties": {
+        "id": "L09",
+        "name": "Bugho Landslide Indicator",
+        "barangay": "Bugho",
+        "feature_type": "Landslide",
+        "risk_level": "Moderate",
+        "original_risk_label": "Low/Moderate",
+        "facility_status": "",
+        "remarks": "Landslide hazard indicator point; original classification retained in original_risk_label. Not a mapped hazard-zone boundary.",
+        "source_dataset": "landslide_indicators.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.265026,
+          10.317621
+        ]
+      },
+      "properties": {
+        "id": "L10",
+        "name": "Cat-iwing Landslide Indicator",
+        "barangay": "Cat-iwing",
+        "feature_type": "Landslide",
+        "risk_level": "Moderate",
+        "original_risk_label": "Low/Moderate",
+        "facility_status": "",
+        "remarks": "Landslide hazard indicator point; original classification retained in original_risk_label. Not a mapped hazard-zone boundary.",
+        "source_dataset": "landslide_indicators.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.234814,
+          10.34937
+        ]
+      },
+      "properties": {
+        "id": "L11",
+        "name": "Navalita Landslide Indicator",
+        "barangay": "Navalita",
+        "feature_type": "Landslide",
+        "risk_level": "Moderate",
+        "original_risk_label": "Low/Moderate",
+        "facility_status": "",
+        "remarks": "Landslide hazard indicator point; original classification retained in original_risk_label. Not a mapped hazard-zone boundary.",
+        "source_dataset": "landslide_indicators.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.241022,
+          10.315595
+        ]
+      },
+      "properties": {
+        "id": "L12",
+        "name": "Plaridel Landslide Indicator",
+        "barangay": "Plaridel",
+        "feature_type": "Landslide",
+        "risk_level": "Moderate",
+        "original_risk_label": "Low/Moderate",
+        "facility_status": "",
+        "remarks": "Landslide hazard indicator point; original classification retained in original_risk_label. Not a mapped hazard-zone boundary.",
+        "source_dataset": "landslide_indicators.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.255951,
+          10.359952
+        ]
+      },
+      "properties": {
+        "id": "L13",
+        "name": "Sabang Landslide Indicator",
+        "barangay": "Sabang",
+        "feature_type": "Landslide",
+        "risk_level": "Moderate",
+        "original_risk_label": "Low/Moderate",
+        "facility_status": "",
+        "remarks": "Landslide hazard indicator point; original classification retained in original_risk_label. Not a mapped hazard-zone boundary.",
+        "source_dataset": "landslide_indicators.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.24672,
+          10.3234
+        ]
+      },
+      "properties": {
+        "id": "S01",
+        "name": "Amaga Screening Point",
+        "barangay": "Amaga",
+        "feature_type": "Screening",
+        "risk_level": "Unclassified",
+        "flood_risk": "Low",
+        "landslide_risk": "Low/Moderate",
+        "status": "Unverified",
+        "remarks": "Screening point only; unverified reference, not a confirmed evacuation center.",
+        "source_dataset": "screening_point.csv"
+      }
+    }
+  ]
+}
